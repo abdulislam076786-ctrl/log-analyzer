@@ -1,0 +1,6 @@
+Dec 20 10:01:12 server sshd: Failed password for root from 192.168.1.50
+Dec 20 10:01:15 server sshd: Failed password for root from 192.168.1.50
+Dec 20 10:01:18 server sshd: Failed password for admin from 192.168.1.50
+Dec 20 10:02:01 server sshd: Accepted password for kali from 192.168.1.10
+Dec 20 10:03:22 server sshd: Failed password for root from 10.0.0.7
+Dec 20 10:03:25 server sshd: Failed password for root from 192.168.1.50
