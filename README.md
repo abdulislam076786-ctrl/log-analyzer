@@ -19,7 +19,7 @@ SOC analysts spend a lot of time reviewing authentication logs. SIEM tools such 
 Requirements: Python 3 (no extra libraries needed)
 
 ```bash
-git clone https://github.com/<abdulislam076786-ctrl>/log-analyzer.git
+git clone https://github.com/abdulislam076786-ctrl/log-analyzer.git
 cd log-analyzer
 python analyzer.py
 ```
